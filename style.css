@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+form {
+    background-color: #e6f2ff;
+    border: 1px solid #b0c4de;
+    width: 500px;
+    padding: 0;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+
+.header {
+    background-color: #3b4e6b;
+    color: white;
+    padding: 5px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.form-group {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 10px;
+    padding: 5px 15px;
+    align-items: center;
+}
+
+.form-group label {
+    text-align: left;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    padding: 4px;
+    box-sizing: border-box;
+    border: 1px solid #999;
+}
+
+textarea {
+    height: 80px;
+    resize: none;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #a0a0a0;
+    margin: 10px 0;
+}
+
+.checkbox-group, .radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.radio-item, .checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.buttons {
+    text-align: center;
+    padding: 15px;
+}
+
+button {
+    padding: 5px 15px;
+    margin: 0 5px;
+    cursor: pointer;
+    background-color: #eee;
+    border: 1px solid #999;
+}

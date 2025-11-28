@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация на сервере</title>
+    <link rel="stylesheet" href="style.css">
+        <script src="script.js"> defer</script>
+
+</head>
+<body>
+
+    <form id="regForm">
+        <div class="header">Регистрация на сервере:</div>
+
+        <div class="form-group">
+            <label for="login">Логин:</label>
+            <input type="text" id="login" name="login" required>
+        </div>
+        <div class="form-group">
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <div class="form-group">
+            <label for="confirm_password">Подтверждение:</label>
+            <input type="password" id="confirm_password" name="confirm_password" required>
+        </div>
+
+        <hr>
+
+        <div class="form-group">
+            <label for="fullname">Полное имя (ФИО):</label>
+            <input type="text" id="fullname" name="fullname" required>
+        </div>
+
+        <div class="form-group">
+            <label>Пол:</label>
+            <div class="radio-group">
+                <div class="radio-item"><input type="radio" name="gender" value="male" id="g_male" checked><label for="g_male">мужской</label></div>
+                <div class="radio-item"><input type="radio" name="gender" value="female" id="g_female"><label for="g_female">женский</label></div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Иностранные языки:</label>
+            <div class="checkbox-group">
+                <div class="checkbox-item"><input type="checkbox" name="langs" value="en" id="l_en"><label for="l_en">Английский</label></div>
+                <div class="checkbox-item"><input type="checkbox" name="langs" value="de" id="l_de"><label for="l_de">Немецкий</label></div>
+                <div class="checkbox-item"><input type="checkbox" name="langs" value="fr" id="l_fr"><label for="l_fr">Французский</label></div>
+                <div class="checkbox-item"><input type="checkbox" name="langs" value="es" id="l_es"><label for="l_es">Испанский</label></div>
+                <div class="checkbox-item"><input type="checkbox" name="langs" value="it" id="l_it"><label for="l_it">Итальянский</label></div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="field">Сфера деятельности:</label>
+            <select id="field" name="field">
+                <option value="education">Образование</option>
+                <option value="medicine">Медицина</option>
+                <option value="it">IT</option>
+                <option value="other">Другое</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="email">email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="info">Дополнительная информация:</label>
+            <textarea id="info" name="info"></textarea>
+        </div>
+
+        <div class="buttons">
+            <button type="submit" id="submitBtn">Готово</button>
+            <button type="reset" id="resetBtn">Сброс</button>
+        </div>
+    </form>
+
+</body>
+</html>
